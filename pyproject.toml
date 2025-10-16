@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermophis"
+version = "0.0.1"
+dependencies = [
+	"beautifulsoup4",
+	"requests",
+	"thefuzz",
+	"vdf",
+	'winreg; platform_system == "Windows"',
+]
+authors = [
+	{ name = "Gongaku", email = "github@gongaku.xyz"}
+]
+description = "Small project to make a pure python steam interface"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE*"]
