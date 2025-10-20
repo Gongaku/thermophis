@@ -3,7 +3,6 @@ import json
 import os
 import requests
 from thermophis.application import WebSteamApp
-from thermophis.conversion_helpers import release_date_to_datetime
 from thermophis.user import SteamUser
 
 logger = logging.getLogger("Steam.store")

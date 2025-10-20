@@ -20,8 +20,8 @@ def get_steam_root() -> Path:
     """
     logger = logging.getLogger("Steam")
 
-    if environ.get("STEAM_ROOT") is not None:
-        steam_path = Path(environ["STEAM_ROOT"])
+    if environ.get("STEAMROOT") is not None:
+        steam_path = Path(environ["STEAMROOT"])
 
         if steam_path.exists():
             logger.info(f"Found steam path: '{steam_path}'")
